@@ -28,35 +28,17 @@ Before deploying, ensure you have:
 
 ## Step 2: Push to GitHub
 
-1. Initialize Git repository (if not already done):
+✅ **COMPLETED** - Your code is already on GitHub!
 
-```bash
-cd D:\Windsurf\Windsurf_Windsurf\Dentist
-git init
-```
+**Repository:** https://github.com/NaveenDara9966/dentist-website
 
-2. Create a new repository on GitHub:
-   - Go to [github.com/new](https://github.com/new)
-   - Name it `dentist-website` (or your preferred name)
-   - Don't initialize with README (we already have one)
-   - Click "Create repository"
-
-3. Add and commit your files:
+To update your code in the future:
 
 ```bash
 git add .
-git commit -m "Initial commit: Family Dentist landing page"
+git commit -m "Your update message"
+git push
 ```
-
-4. Connect to GitHub and push:
-
-```bash
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/dentist-website.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your actual GitHub username.
 
 ## Step 3: Deploy to Vercel
 
@@ -66,24 +48,26 @@ Replace `YOUR_USERNAME` with your actual GitHub username.
 
 2. Click "Add New..." → "Project"
 
-3. Import your `dentist-website` repository
+3. Import your repository: `NaveenDara9966/dentist-website`
 
 4. Configure your project:
-   - **Framework Preset**: Next.js (should auto-detect)
-   - **Root Directory**: `./`
+   - **Framework Preset**: Next.js (auto-detected ✅)
+   - **Root Directory**: `./` (default)
    - **Build Command**: `npm run build` (default)
    - **Output Directory**: `.next` (default)
 
-5. Add Environment Variables:
+5. **Add Environment Variable (IMPORTANT):**
    - Click "Environment Variables"
-   - Add: `RESEND_API_KEY` = `your_resend_api_key_here`
-   - Make sure it's available for Production, Preview, and Development
+   - Add:
+     - **Name:** `RESEND_API_KEY`
+     - **Value:** `re_XNvGMQHA_Fa5axHKqQA9krLTj6KgezQgZ`
+   - ✅ Check: Production, Preview, Development
 
 6. Click "Deploy"
 
-7. Wait for deployment to complete (usually 1-2 minutes)
+7. Wait 2-3 minutes for deployment
 
-8. Your site will be live at `https://your-project-name.vercel.app`
+8. Your site will be live at `https://dentist-website.vercel.app` (or similar)
 
 ### Option B: Deploy via Vercel CLI
 
